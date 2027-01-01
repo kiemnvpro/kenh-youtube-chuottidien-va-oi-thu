@@ -1,0 +1,10 @@
+// node dung.mjs <thư mục phim> [anh t1,t2,...]  -> out/anh.jpg hoặc out/<tên>.mp4
+import{createRequire}from'module';import fs from'fs';import path from'path';import{spawn,execFileSync as X}from'child_process';import{fileURLToPath}from'url';
+const{chromium}=createRequire(import.meta.url)('playwright');const R=path.dirname(fileURLToPath(import.meta.url)),D=path.resolve(process.argv[2]),O=D+'/out';
+const br=await chromium.launch({args:['--allow-file-access-from-files']});
+const mk=async()=>{const p=await br.newPage();p.on('pageerror',e=>console.log('LỖI',e.message));await p.goto('file://'+R+'/khung.html');await p.addScriptTag({path:O+'/time.js'});await p.addScriptTag({path:D+'/phim.js'});await p.evaluate(async()=>{await document.fonts.load('900 90px BVP','TẮT abc');await document.fonts.ready;c=document.getElementById('v').getContext('2d')});return p};
+const sh=async(p,t,q=.95)=>Buffer.from((await p.evaluate(([t,q])=>{draw(t);return document.getElementById('v').toDataURL('image/jpeg',q)},[t,q])).split(',')[1],'base64');
+if(process.argv[3]=='anh'){const p=await mk(),T=process.argv[4].split(',').map(Number);fs.mkdirSync(O+'/a',{recursive:true});for(const[i,t]of T.entries())fs.writeFileSync(`${O}/a/${String(i).padStart(2,'0')}.jpg`,await sh(p,t));X('ffmpeg',['-y','-v','error','-i',O+'/a/%02d.jpg','-frames:v','1','-vf',`scale=400:-1,tile=5x${Math.ceil(T.length/5)}:padding=6`,O+'/anh.jpg']);fs.rmSync(O+'/a',{recursive:true})}
+else{const p0=await mk(),dur=await p0.evaluate('TL.D'),N=Math.round(dur*30),K=4,F=O+'/khung';fs.rmSync(F,{recursive:true,force:true});fs.mkdirSync(F);await Promise.all([...Array(K).keys()].map(async k=>{const p=await mk();for(let i=k;i<N;i+=K)fs.writeFileSync(`${F}/${String(i).padStart(5,'0')}.jpg`,await sh(p,i/30))}));
+ X('ffmpeg',['-y','-v','error','-r','30','-i',F+'/%05d.jpg','-i',O+'/mix.wav','-c:v','libx264','-crf','17','-preset','medium','-pix_fmt','yuv420p','-c:a','aac','-b:a','192k','-shortest','-movflags','+faststart',`${O}/${path.basename(D)}.mp4`]);fs.rmSync(F,{recursive:true});console.log(N,'khung')}
+await br.close();

@@ -5,7 +5,7 @@ description: Quy tắc viết kịch bản, dựng, đặt tiêu đề và đăn
 
 # Video cho kênh Chuột Tí Điện
 
-Phiên bản 2 (01/01/2027). Mức chắc chắn của mỗi quy tắc: [DỮ LIỆU] có số liệu kênh hoặc đối thủ; [THỬ] giả thuyết cần kiểm chứng.
+Phiên bản 3 (01/01/2027). Mức chắc chắn của mỗi quy tắc: [DỮ LIỆU] có số liệu kênh hoặc đối thủ; [THỬ] giả thuyết cần kiểm chứng.
 
 ## Kênh
 - Nhân vật: Tí Điện, chú chuột từng gặm dây điện, bị giật vài lần nên đi học nghề. Xưng "Tí" hoặc "mình", gọi người xem là "bạn".
@@ -48,8 +48,63 @@ Phiên bản 2 (01/01/2027). Mức chắc chắn của mỗi quy tắc: [DỮ LI
 - Câu cuối phải nói hết ý, không bị cắt ngang. Nên là câu hỏi về chính nhà người xem ("Ổ cắm máy giặt nhà bạn có dây nối đất không?"). [THỬ: thấy ở MacVN2XT_dM, ca8zy4vtLPY, Pj4Gd0ZcHHs]
 - Gắn "Video liên quan" trỏ tới video dài cùng chủ đề.
 
-Mẫu Short công tắc:
-> "Tắt đèn rồi, sao thay bóng vẫn bị giật? Vì công tắc đấu nhầm vào dây trung tính. Đèn tắt thật, nhưng đui đèn vẫn còn điện. Đấu đúng: dây pha L vào công tắc, ra công tắc rồi mới lên đèn. Dây N đi thẳng tới đèn. Trước khi thay bóng, ngắt aptomat và thử bằng bút. Nhà bạn có ai thay bóng mà chỉ tắt công tắc không?"
+Kịch bản mẫu và phim mẫu: `video-mau/dui-den/` (đọc `loi.json` để lấy lời, `phim.js` để lấy cảnh). Cách dựng phim mới: `video-mau/README.md`.
+
+## Hook: chọn một trong bốn kiểu
+| Kiểu | Khung | Ví dụ cho kênh |
+|---|---|---|
+| Làm đúng mà vẫn hỏng | Đã làm X rồi, sao vẫn Y? | Tắt đèn rồi, thay bóng vẫn bị giật? |
+| Chuyện nhỏ có cú lật | Một việc thường ngày, rồi hậu quả ngược đời | Tối rút phích đi ngủ, sáng dậy tivi chết |
+| Cảm giác ngay tại nhà | Sờ, ngửi, nghe thấy Z? Đừng làm W | Sờ máy giặt thấy tê tay? Đừng sờ lại! |
+| Kẻ bị nghi oan | Ai cũng đổ cho A. Oan quá! | Công tơ vẫn quay, đừng đổ cho cục sạc |
+
+- Hai kiểu đầu có ở các Short cao nhất: ca8zy4vtLPY 47.343 view, Il8IvaskoJI 40.631, MacVN2XT_dM 20.844. [DỮ LIỆU, mẫu nhỏ]
+- Khung hình số 0 phải đang có chuyện xảy ra, kèm chữ lớn 2 dòng, tối đa 6 chữ. Không mờ dần, không chớp trắng che khung đầu.
+- Tắt tiếng vẫn hiểu được hook.
+
+## Lời thoại
+- 15–16 âm tiết mỗi câu là tối đa; trung bình 8–10. Xen câu cực ngắn: "Ối!", "Oan quá!", "Đây rồi!". [DỮ LIỆU: đối thủ 11–21 câu trong 35–53 giây]
+- Tốc độ cả video 3,5–4,4 âm tiết mỗi giây, tính cả khoảng nghỉ.
+- Ưu tiên "dây nóng, dây nguội" trong Short; "L, N" chỉ ghi trên hình hoặc trong video dài.
+- Mỗi câu phải đổi được một hình. Câu không vẽ được thì bỏ.
+- Có một chỗ lật (phát hiện thủ phạm) ở khoảng 1/4 đến 1/3 video và một chỗ "à, ra thế" ở khoảng giữa.
+- Câu giải thích dùng hình ảnh đời thường (nước chảy, cầu trượt, chen qua khe cửa), không dùng định nghĩa.
+
+## Nhân vật Tí
+- Tí là người đi điều tra, không phải người đứng cạnh bảng giảng bài. Mỗi Short Tí phải: gặp chuyện, chui vào, lần theo, chỉ thủ phạm, sửa, hỏi người xem.
+- Giữ nguyên: lông xám, tai hồng, mũ vàng có tia sét, yếm xanh, đuôi là dây điện có phích cam.
+- Ít nhất 5 biểu cảm trong một Short: hoảng, ngạc nhiên, bực, nghĩ, vui. Mắt luôn nhìn về chỗ cần xem. Miệng khớp tiếng.
+- Mỗi Short có một hành động chỉ Tí làm được: đu dây điện, chui lỗ ổ cắm, trượt dây nối đất.
+- Tí được giật kiểu hoạt hình ở hook; không cho hình người thật bị giật, không biến bị giật thành trò nên bắt chước.
+
+## Hình ảnh
+- Thứ tự ưu tiên: (1) vật thật hoặc 3D cắt đôi, (2) hoạt hình 2D có bối cảnh, (3) thẻ chữ và sơ đồ trên nền tối. [DỮ LIỆU, mẫu nhỏ, đề tài khác nhau. Cùng kênh Hiểu Điện Dễ Ợt: 3D 47.343 và 20.844; 2D 9.259 và 8.234; đồ họa nền tối 2.098 và 1.912. Chuyện Thợ Giấu: tả thực 31.312, 14.196, 10.961; hoạt hình 2D 1.155]
+- Hướng cho kênh: thiết bị tả thực hoặc 3D, Tí 2D hoặc 3D ở bên trong. Phim mẫu hiện là 2D, dùng làm bản nháp chuyển động và làm phương án rẻ.
+- Dây có điện phải phát sáng và có hạt chạy; dây hết điện thì tối. Người xem nhìn màu là hiểu, không cần đọc.
+- Mỗi cảnh một tiêu điểm. Vòng tròn, mũi tên, dấu X hoặc dấu tích hiện đúng lúc lời nhắc tới.
+- Vùng an toàn trên khung 1080 x 1920: chữ và mặt nằm trong y 220–1500, x 40–940. Tiêu đề y 250–500, phụ đề y khoảng 1460, không đè lên mặt Tí hoặc chỗ lỗi.
+- Phụ đề 2–4 chữ mỗi lần, chữ đang đọc màu vàng, viền đậm. Font có dấu tiếng Việt, cỡ từ 78 trở lên.
+
+## Chuyển cảnh và hiệu ứng
+| Chuyện đang kể | Chuyển cảnh |
+|---|---|
+| Vào bên trong thiết bị | Phóng xuyên qua vật (0,5–0,9 giây) |
+| Tìm nguyên nhân | Máy quay chạy liền theo dây, Tí đu theo |
+| Sai thành đúng | Giữ nguyên khung, chỉ đổi đúng chỗ sai |
+| So sánh | Hai ô trượt vào từ hai bên |
+| Sang ý mới | Mảng màu quét ngang, tối đa 3 lần mỗi Short |
+| Kết | Tư thế cuối giống khung đầu để nối vòng |
+
+- Mỗi chuyển cảnh phải có lý do ở cột trái. Không dùng lật trang, xoay khối, mờ chồng mặc định.
+- Rung màn hình chỉ ở lúc giật, lúc ngắt công tắc, lúc gạt aptomat. Không chớp sáng quá 3 lần mỗi giây.
+- Chuyển động có lấy đà và nảy nhẹ khi dừng; không chạy đều một tốc độ.
+- Sau thông tin quan trọng giữ hình ít nhất 0,5 giây.
+
+## Âm thanh
+- Mỗi hành động thấy được có một tiếng riêng: xẹt, tạch, cạch, vút, tinh, è è (sai).
+- Lặng nhạc ngay trước và trong khoảnh khắc quan trọng nhất để tiếng "tạch" nổi bật.
+- Nhạc nhỏ hơn giọng khoảng 18–22 dB, tự hạ khi có lời. Tổng thể khoảng -14 LUFS.
+- Chỉ dùng nhạc và tiếng có quyền sử dụng, ghi lại nguồn.
 
 ## Video dài: 5–8 phút
 - 0–10 giây: nêu vấn đề và hậu quả. 10–20 giây: nói người xem sẽ làm được gì. Sau đó vào bài ngay.
@@ -68,11 +123,20 @@ Mẫu Short công tắc:
 - Ảnh bìa: một vật, một lỗi, tối đa 4 chữ, đọc được trên điện thoại.
 
 ## Giọng đọc và phụ đề
+- Giọng Tí: trẻ, lanh, tò mò, hơi tinh nghịch; như kể cho bạn bè nghe chứ không đọc tin. Giữ một giọng duy nhất cho mọi video.
+- Đổi sắc thái theo cảnh: hook gấp, trong thiết bị thì hoảng, tìm ra thủ phạm thì đắc chí, phần an toàn chậm và rõ, câu hỏi cuối thân mật.
+- Nghỉ 0,25–0,5 giây trước chỗ lật; các chỗ khác nghỉ dưới 0,3 giây.
+- Giọng nên thử trên ElevenLabs: "Mr. Techy - Clear & Engaging" (nam trẻ miền Bắc, năng lượng), "Quang Thang – Tried It Myself" (nam trẻ, như kể chuyện), "Anh Manh - Expressive Dubbing Actor" (lồng tiếng nhân vật). Chọn bằng mô tả, chưa nghe thử. Gói miễn phí không có quyền dùng thương mại; kiểm tra điều khoản trước khi bật kiếm tiền.
+- Giọng Piper vais1000 trong phim mẫu chỉ để canh nhịp. Nếu đăng, phải ghi nguồn "Giọng: VAIS1000, CC BY 4.0".
 - Nghe lại các từ: aptomat, WiFi, Tuya, Smart Life, dây L, dây N, 1,5 mm², 10 A.
 - Tự tải phụ đề tiếng Việt đã sửa, vì phụ đề tự động nhận sai nhiều thuật ngữ.
 
 ## Kiểm tra trước khi đăng (thiếu một mục thì chưa đăng)
 - [ ] 2 giây đầu có vấn đề cụ thể
+- [ ] Khung đầu tiên dừng lại vẫn thấy chuyện đang xảy ra và đọc được chữ
+- [ ] Xem tắt tiếng một lần vẫn hiểu; nghe không hình một lần vẫn hiểu
+- [ ] Phụ đề và tiêu đề không che mặt Tí, không che chỗ lỗi
+- [ ] Mỗi chuyển cảnh và hiệu ứng có lý do
 - [ ] Short kín khung dọc 9:16, xem trên điện thoại đọc được mọi chữ
 - [ ] Không có lời hứa mà video không thực hiện
 - [ ] Câu cuối trọn vẹn
@@ -85,7 +149,7 @@ Mẫu Short công tắc:
 | Ngày | Sub | Tổng video | Short nổi bật | Video dài nổi bật | Đã đổi gì trong skill | Kết quả thay đổi trước |
 |---|---|---|---|---|---|---|
 | 27/12/2026 | 0 | 2 | Q4UOzruEG44: 305 view, 3 like (khoảng 13 giờ) | lRmyP0591-4: 3 view, 1 like | Tạo phiên bản 1 | Chưa có |
-| 01/01/2027 | 0 | 2 (không có video mới) | Q4UOzruEG44: 316 view, 3 like | lRmyP0591-4: 19 view, 2 like | Short kín khung dọc và hình vật cắt đôi; câu cuối hỏi về nhà người xem; đổi hàng chờ | Chưa kiểm chứng được vì chưa có video làm theo phiên bản 1 |
+| 01/01/2027 | 0 | 2 (không có video mới) | Q4UOzruEG44: 316 view, 3 like | lRmyP0591-4: 19 view, 2 like | Short kín khung dọc và hình vật cắt đôi; câu cuối hỏi về nhà người xem; đổi hàng chờ. Cùng ngày lên phiên bản 3: hook, lời thoại, nhân vật, hình ảnh, chuyển cảnh, âm thanh, giọng; thêm phim mẫu | Chưa kiểm chứng được vì chưa có video làm theo phiên bản 1 |
 
 ## Đối thủ theo dõi
 | Kênh | Mốc 01/01/2027 | Bài học |
@@ -97,3 +161,10 @@ Mẫu Short công tắc:
 | Duy Khoa Home Electric (@duykhoabh) | 0jArEp7NIA8 115.029 view, 130 like: ngoại lệ, có thể có quảng cáo. Video dài khác phần lớn dưới 250 | Đăng nhiều nhưng tiêu đề dài, kỹ thuật nặng thì ít người xem |
 
 Đã bỏ Heavenly Dragon: kênh chủ yếu về ô tô. Video tham khảo còn dùng được: xdNIYZVWIt8 (đấu công tắc, 621.646 view).
+
+## Nguồn đã học (01/01/2027)
+Tóm ý và viết lại cho kênh, không chép nguyên văn:
+- social-media-skills: youtube-shorts, viral-reverse-engineering. Giữ người xem từ giây đầu, nối vòng, tách cơ chế khỏi bề ngoài.
+- animation-studio. Một mốc thời gian chung cho hình và tiếng, nén giãn, vùng an toàn.
+- video-shotcraft. Mỗi cảnh một hiệu ứng, thông tin phải có lúc đứng yên, rung màn hình tối đa 3 lần.
+- LLM SkillHub: cth9191/animate, ishuagrawal/video-by-reference. Giọng đọc là đồng hồ, soi lại từng khung, học nguyên lý chứ không sao chép.

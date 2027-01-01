@@ -1,0 +1,12 @@
+[
+ {"t":"Tắt đèn rồi, thay bóng vẫn bị giật?","s":1.12,"g":0.35,"st":"TẮT RỒI|VẪN GIẬT?"},
+ {"t":"Để Tí chui vào xem!","s":1.12,"g":0.3,"st":""},
+ {"t":"Ối! Đèn tắt ngóm, mà đui vẫn còn điện!","s":1.1,"g":0.25,"st":"ĐUI ĐÈN|CÒN ĐIỆN!"},
+ {"t":"Lần theo dây nóng... Đây rồi, công tắc!","s":1.08,"g":0.2,"st":""},
+ {"t":"Nó cắt nhầm dây nguội. Đèn vẫn tắt, nhưng dây nóng chạy thẳng lên đui.","s":1.08,"g":0.25,"st":"SAI: CẮT|DÂY NGUỘI"},
+ {"t":"Sửa lại: cho dây nóng qua công tắc trước.","s":1.08,"g":0.45,"st":"ĐÚNG: CẮT|DÂY NÓNG"},
+ {"t":"Điện dừng ngay tại đây!","s":1.05,"g":0.3,"st":"ĐÚNG: CẮT|DÂY NÓNG"},
+ {"t":"Khổ nỗi, từ ngoài nhìn vào, hai kiểu y hệt nhau.","s":1.1,"g":0.15,"st":"KIỂU NÀO|SAI?"},
+ {"t":"Nên trước khi thay bóng: ngắt aptomat, rồi thử lại bằng bút.","s":1.05,"g":0.75,"st":"NGẮT APTOMAT|RỒI THỬ BÚT"},
+ {"t":"Nhà bạn có ai thay bóng mà chỉ tắt công tắc không?","s":1.1,"g":0.25,"st":"NHÀ BẠN|THÌ SAO?"}
+]
