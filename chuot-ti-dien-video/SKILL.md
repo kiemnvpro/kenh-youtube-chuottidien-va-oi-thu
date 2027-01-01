@@ -129,7 +129,7 @@ Kịch bản mẫu và phim mẫu: `video-mau/dui-den-3d/` (bản chuẩn) và `
 - Giọng Tí: trẻ, lanh, tò mò, hơi tinh nghịch; như kể cho bạn bè nghe chứ không đọc tin. Giữ một giọng duy nhất cho mọi video.
 - Đổi sắc thái theo cảnh: hook gấp, trong thiết bị thì hoảng, tìm ra thủ phạm thì đắc chí, phần an toàn chậm và rõ, câu hỏi cuối thân mật.
 - Nghỉ 0,25–0,5 giây trước chỗ lật; các chỗ khác nghỉ dưới 0,3 giây.
-- Giọng nên thử trên ElevenLabs: "Mr. Techy - Clear & Engaging" (nam trẻ miền Bắc, năng lượng), "Quang Thang – Tried It Myself" (nam trẻ, như kể chuyện), "Anh Manh - Expressive Dubbing Actor" (lồng tiếng nhân vật). Chọn bằng mô tả, chưa nghe thử. Gói miễn phí không có quyền dùng thương mại; kiểm tra điều khoản trước khi bật kiếm tiền.
+- GIỌNG ĐÃ CHỐT (01/01/2027): Kiều Linh, nữ, giọng Sài Gòn, trên vidIQ (voiceId `qByVAGjXwGlkcRDJoiHg`). Dùng cho mọi video của Tí, không đổi giọng giữa chừng. Mỗi câu một tệp, đặt vào `out/take/` rồi dựng lại.
 - Giọng Piper vais1000 trong phim mẫu chỉ để canh nhịp. Nếu đăng, phải ghi nguồn "Giọng: VAIS1000, CC BY 4.0".
 - Nghe lại các từ: aptomat, WiFi, Tuya, Smart Life, dây L, dây N, 1,5 mm², 10 A.
 - Tự tải phụ đề tiếng Việt đã sửa, vì phụ đề tự động nhận sai nhiều thuật ngữ.
