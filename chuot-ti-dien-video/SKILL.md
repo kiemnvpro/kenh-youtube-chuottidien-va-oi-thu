@@ -49,7 +49,7 @@ Phiên bản 2 (01/01/2027). Mức chắc chắn của mỗi quy tắc: [DỮ LI
 - Gắn "Video liên quan" trỏ tới video dài cùng chủ đề.
 
 Mẫu Short công tắc:
-> "Tắt đèn rồi, sao thay bóng vẫn bị giật? Vì công tắc đấu nhầm vào dây trung tính. Đèn tắt thật, nhưng đuôi đèn vẫn còn điện. Đấu đúng: dây pha L vào công tắc, ra công tắc rồi mới lên đèn. Dây N đi thẳng tới đèn. Trước khi thay bóng, ngắt aptomat và thử bằng bút. Nhà bạn có ai thay bóng mà chỉ tắt công tắc không?"
+> "Tắt đèn rồi, sao thay bóng vẫn bị giật? Vì công tắc đấu nhầm vào dây trung tính. Đèn tắt thật, nhưng đui đèn vẫn còn điện. Đấu đúng: dây pha L vào công tắc, ra công tắc rồi mới lên đèn. Dây N đi thẳng tới đèn. Trước khi thay bóng, ngắt aptomat và thử bằng bút. Nhà bạn có ai thay bóng mà chỉ tắt công tắc không?"
 
 ## Video dài: 5–8 phút
 - 0–10 giây: nêu vấn đề và hậu quả. 10–20 giây: nói người xem sẽ làm được gì. Sau đó vào bài ngay.
