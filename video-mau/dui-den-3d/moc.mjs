@@ -1,0 +1,5 @@
+// xuất mốc hình sang âm thanh: một nguồn thời gian duy nhất
+import fs from'fs';import vm from'vm';import path from'path';import{fileURLToPath}from'url';const d=path.dirname(fileURLToPath(import.meta.url));const x={window:{}};x.window=x;x.Math=Math;vm.createContext(x);
+const E=vm.runInContext(fs.readFileSync(d+'/out/time.js','utf8')+';\n'+fs.readFileSync(d+'/../ti.js','utf8')+';\n'+fs.readFileSync(d+'/moc-hinh.js','utf8')+';E',x);
+const s=[[0,'zap',1],[1.27,'boing',.8],[E.dive,'whoosh',1],[E.inn,'zap',.35],[E.inn+.05,'pop',.7],[E.ride,'zip',.9],[E.sw,'pop',.9],[E.mark,'buzz',.9],[E.fix,'whoosh',.7],[E.fix+.55,'click',.8],[E.tach,'thunk',1.2],[E.tach+.14,'ding',.7],[E.split-.16,'whoosh',.9],[E.split+.5,'pop',.7],[E.split+.68,'pop',.8],[E.brk-.16,'whoosh',.9],[E.snap-.02,'thunk',1.3],[E.pen-.1,'whoosh',.7],[E.pen+.55,'ding',.7],[E.ask-.16,'whoosh',.9],[E.ask+.2,'pop',.7]];
+fs.writeFileSync(d+'/tieng-dong.json',JSON.stringify(s.map(q=>[+q[0].toFixed(3),q[1],q[2]])));fs.writeFileSync(d+'/lang.json',JSON.stringify([[-.2,1.25],[E.tach-.3,E.tach+.5]]));console.log(JSON.stringify(E));

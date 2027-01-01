@@ -48,7 +48,7 @@ Phiên bản 3 (01/01/2027). Mức chắc chắn của mỗi quy tắc: [DỮ LI
 - Câu cuối phải nói hết ý, không bị cắt ngang. Nên là câu hỏi về chính nhà người xem ("Ổ cắm máy giặt nhà bạn có dây nối đất không?"). [THỬ: thấy ở MacVN2XT_dM, ca8zy4vtLPY, Pj4Gd0ZcHHs]
 - Gắn "Video liên quan" trỏ tới video dài cùng chủ đề.
 
-Kịch bản mẫu và phim mẫu: `video-mau/dui-den/` (đọc `loi.json` để lấy lời, `phim.js` để lấy cảnh). Cách dựng phim mới: `video-mau/README.md`.
+Kịch bản mẫu và phim mẫu: `video-mau/dui-den-3d/` (bản chuẩn) và `video-mau/dui-den/` (bản nháp 2D) (đọc `loi.json` để lấy lời, `phim.mjs` để lấy cảnh). Cách dựng phim mới: `video-mau/README.md`.
 
 ## Hook: chọn một trong bốn kiểu
 | Kiểu | Khung | Ví dụ cho kênh |
@@ -73,13 +73,16 @@ Kịch bản mẫu và phim mẫu: `video-mau/dui-den/` (đọc `loi.json` để
 ## Nhân vật Tí
 - Tí là người đi điều tra, không phải người đứng cạnh bảng giảng bài. Mỗi Short Tí phải: gặp chuyện, chui vào, lần theo, chỉ thủ phạm, sửa, hỏi người xem.
 - Giữ nguyên: lông xám, tai hồng, mũ vàng có tia sét, yếm xanh, đuôi là dây điện có phích cam.
-- Ít nhất 5 biểu cảm trong một Short: hoảng, ngạc nhiên, bực, nghĩ, vui. Mắt luôn nhìn về chỗ cần xem. Miệng khớp tiếng.
+- Ít nhất 5 biểu cảm trong một Short: hoảng, ngạc nhiên, bực, nghĩ, vui. Mắt luôn nhìn về chỗ cần xem. Lông mày không bị mũ che; đang bực thì miệng không cười. Miệng khớp tiếng.
 - Mỗi Short có một hành động chỉ Tí làm được: đu dây điện, chui lỗ ổ cắm, trượt dây nối đất.
 - Tí được giật kiểu hoạt hình ở hook; không cho hình người thật bị giật, không biến bị giật thành trò nên bắt chước.
 
 ## Hình ảnh
 - Thứ tự ưu tiên: (1) vật thật hoặc 3D cắt đôi, (2) hoạt hình 2D có bối cảnh, (3) thẻ chữ và sơ đồ trên nền tối. [DỮ LIỆU, mẫu nhỏ, đề tài khác nhau. Cùng kênh Hiểu Điện Dễ Ợt: 3D 47.343 và 20.844; 2D 9.259 và 8.234; đồ họa nền tối 2.098 và 1.912. Chuyện Thợ Giấu: tả thực 31.312, 14.196, 10.961; hoạt hình 2D 1.155]
-- Hướng cho kênh: thiết bị tả thực hoặc 3D, Tí 2D hoặc 3D ở bên trong. Phim mẫu hiện là 2D, dùng làm bản nháp chuyển động và làm phương án rẻ.
+- HƯỚNG ĐÃ CHỐT (01/01/2027): thiết bị, dây và bối cảnh dựng 3D; Tí giữ nét vẽ 2D viền đậm, có bóng đổ lên cảnh. Chưa có số liệu kênh để biết hướng này tốt hơn.
+- Ánh sáng 3D: phòng tối xanh đậm, một đèn chính ấm từ trên bên trái, chỗ có điện tự phát sáng cam. Sứ và nhựa trắng không được cháy sáng; dây nóng phải còn nhìn ra màu đỏ.
+- Vật thể có sẵn trong `video-mau/vat3d.mjs`: đui cắt đôi, bóng đèn, công tắc cắt đôi, cần gạt, aptomat, bút thử, ghế, tường gạch. Cần vật mới (ổ cắm, máy giặt) thì thêm vào tệp này để dùng lại.
+- Máy quay luôn trôi hoặc xoay nhẹ để thấy chiều sâu; không để khung đứng yên quá 2 giây.
 - Dây có điện phải phát sáng và có hạt chạy; dây hết điện thì tối. Người xem nhìn màu là hiểu, không cần đọc.
 - Mỗi cảnh một tiêu điểm. Vòng tròn, mũi tên, dấu X hoặc dấu tích hiện đúng lúc lời nhắc tới.
 - Vùng an toàn trên khung 1080 x 1920: chữ và mặt nằm trong y 220–1500, x 40–940. Tiêu đề y 250–500, phụ đề y khoảng 1460, không đè lên mặt Tí hoặc chỗ lỗi.
@@ -149,7 +152,7 @@ Kịch bản mẫu và phim mẫu: `video-mau/dui-den/` (đọc `loi.json` để
 | Ngày | Sub | Tổng video | Short nổi bật | Video dài nổi bật | Đã đổi gì trong skill | Kết quả thay đổi trước |
 |---|---|---|---|---|---|---|
 | 27/12/2026 | 0 | 2 | Q4UOzruEG44: 305 view, 3 like (khoảng 13 giờ) | lRmyP0591-4: 3 view, 1 like | Tạo phiên bản 1 | Chưa có |
-| 01/01/2027 | 0 | 2 (không có video mới) | Q4UOzruEG44: 316 view, 3 like | lRmyP0591-4: 19 view, 2 like | Short kín khung dọc và hình vật cắt đôi; câu cuối hỏi về nhà người xem; đổi hàng chờ. Cùng ngày lên phiên bản 3: hook, lời thoại, nhân vật, hình ảnh, chuyển cảnh, âm thanh, giọng; thêm phim mẫu | Chưa kiểm chứng được vì chưa có video làm theo phiên bản 1 |
+| 01/01/2027 | 0 | 2 (không có video mới) | Q4UOzruEG44: 316 view, 3 like | lRmyP0591-4: 19 view, 2 like | Short kín khung dọc và hình vật cắt đôi; câu cuối hỏi về nhà người xem; đổi hàng chờ. Cùng ngày lên phiên bản 3: hook, lời thoại, nhân vật, hình ảnh, chuyển cảnh, âm thanh, giọng; thêm phim mẫu 2D và 3D, chốt hướng 3D | Chưa kiểm chứng được vì chưa có video làm theo phiên bản 1 |
 
 ## Đối thủ theo dõi
 | Kênh | Mốc 01/01/2027 | Bài học |

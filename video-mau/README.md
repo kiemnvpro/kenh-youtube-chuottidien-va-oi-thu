@@ -1,5 +1,28 @@
 # Phim mẫu và cách dựng
 
+**Bản chuẩn: `dui-den-3d/dui-den-3d.mp4`.** Thiết bị 3D, Tí 2D. Bản 2D bên dưới dùng để nháp nhanh.
+
+## Dựng bản 3D
+| Tệp | Việc |
+|---|---|
+| `vat3d.mjs` | Kho vật thể 3D, đèn, máy quay |
+| `dui-den-3d/moc-hinh.js` | Mốc thời gian các sự kiện, suy ra từ lời |
+| `dui-den-3d/phim.mjs` | Các cảnh 3D |
+| `dung3d.mjs` | Xuất ảnh kiểm tra, xuất khung, ghép phim |
+
+```bash
+cd video-mau && npm install
+python3 dui-den-3d/giong.py <đường dẫn>/vi_VN-vais1000-medium.onnx
+node dui-den-3d/moc.mjs
+python3 am-thanh.py dui-den-3d
+node dung3d.mjs dui-den-3d anh 0,1,5,10 0.5   # xem thử, nửa độ nét
+node dung3d.mjs dui-den-3d khung 0 99999      # xuất mọi khung, chạy lại thì làm tiếp phần thiếu
+node dung3d.mjs dui-den-3d ghep               # ghép với tiếng
+```
+Đổi lời hoặc cảnh thì xóa `dui-den-3d/out/khung/` trước khi xuất lại. Không cần card đồ họa.
+
+## Bản 2D
+
 `dui-den/dui-den.mp4`: Short 24 giây, 1080 x 1920, vẽ và trộn tiếng hoàn toàn bằng mã. Giọng chỉ để canh nhịp.
 
 | Tệp | Việc |
