@@ -5,7 +5,7 @@ description: Quy tắc viết kịch bản, dựng, đặt tiêu đề và đăn
 
 # Video cho kênh Chuột Tí Điện
 
-Phiên bản 1 (27/12/2026). Mức chắc chắn của mỗi quy tắc: [DỮ LIỆU] có số liệu kênh hoặc đối thủ; [THỬ] giả thuyết cần kiểm chứng.
+Phiên bản 2 (01/01/2027). Mức chắc chắn của mỗi quy tắc: [DỮ LIỆU] có số liệu kênh hoặc đối thủ; [THỬ] giả thuyết cần kiểm chứng.
 
 ## Kênh
 - Nhân vật: Tí Điện, chú chuột từng gặm dây điện, bị giật vài lần nên đi học nghề. Xưng "Tí" hoặc "mình", gọi người xem là "bạn".
@@ -23,12 +23,14 @@ Phiên bản 1 (27/12/2026). Mức chắc chắn của mỗi quy tắc: [DỮ LI
 - Ưu tiên câu hỏi về hiện tượng lạ trong nhà hơn bài "hướng dẫn lắp X". [THỬ, có tín hiệu từ đối thủ]
 - Mỗi Short chỉ có một ý.
 - Short và video dài cùng chủ đề đi thành cặp: Short nêu lỗi, video dài giải thích và hướng dẫn trọn vẹn.
-- Hàng chờ:
-  1. Tắt công tắc rồi sao đèn LED vẫn sáng mờ?
-  2. Có chống giật rồi sao vẫn bị giật?
-  3. Vì sao công tắc phải cắt dây pha?
-  4. Vì sao aptomat cứ nhảy liên tục?
-  5. Mạch đèn cầu thang (đã hứa ở tập 1). Mở bằng câu hỏi, và nhắm thêm học sinh Công nghệ 9.
+- Hàng chờ (Tết 06/02/2027, ưu tiên đồ điện dùng nhiều dịp Tết):
+  1. Làm lại Short công tắc: "Tắt đèn rồi, sao đui đèn vẫn còn điện?" (bản mới, không đăng lại bản cũ)
+  2. Ổ cắm ấm lên mà aptomat không nhảy, vì sao?
+  3. Sờ máy giặt thấy tê tay, điện ở đâu ra?
+  4. Nút Test trên bình nóng lạnh để làm gì? Có chống giật sao vẫn bị giật?
+  5. Aptomat nhảy lần thứ hai: đừng gạt lại vội
+  6. Mạch đèn cầu thang (đã hứa ở tập 1). Góc mở: kiểu đấu khiến tắt đèn rồi đui vẫn có điện. Nhắm thêm học sinh Công nghệ 9.
+  7. Đèn LED tắt rồi vẫn sáng mờ: để sau. Tháng 12/2026 đã có hơn 10 Short cùng đề tài, phần lớn dưới 2.000 view.
 
 ## Short: 15–40 giây
 | Giây | Nội dung |
@@ -38,13 +40,16 @@ Phiên bản 1 (27/12/2026). Mức chắc chắn của mỗi quy tắc: [DỮ LI
 | 10–25 | Cách ĐÚNG, có sơ đồ với nhãn L và N rõ |
 | 3–5 giây cuối | Một câu chốt trọn vẹn, nối được về câu mở đầu |
 
+- Dựng dọc 9:16 kín khung. CẤM thu video ngang vào giữa rồi chèn tiêu đề và lời mời cố định ở trên, dưới. [DỮ LIỆU: Short Q4UOzruEG44 chỉ dùng khoảng 1/3 màn hình cho nội dung, sơ đồ và phụ đề không đọc được trên điện thoại; 316 view. MacVN2XT_dM cùng đề tài, kín khung: 20.560 view]
+- Hình chính là vật thật cắt đôi hoặc cận cảnh chỗ hỏng (đui đèn, lõi ổ cắm, chân phích cháy), không phải thẻ chữ. Tí Điện là chuột nên cho Tí chui vào trong thiết bị để chỉ chỗ lỗi. [THỬ]
+- Phụ đề to, tối đa khoảng 5 chữ mỗi lần, nằm trên vùng nút bấm của Shorts.
 - CẤM lấy nguyên đoạn mở đầu của video dài làm Short. Viết kịch bản riêng.
 - CẤM hứa điều Short không có ("10 phút nữa", "cuối video mình sẽ...").
-- Câu cuối phải nói hết ý, không bị cắt ngang.
+- Câu cuối phải nói hết ý, không bị cắt ngang. Nên là câu hỏi về chính nhà người xem ("Ổ cắm máy giặt nhà bạn có dây nối đất không?"). [THỬ: thấy ở MacVN2XT_dM, ca8zy4vtLPY, Pj4Gd0ZcHHs]
 - Gắn "Video liên quan" trỏ tới video dài cùng chủ đề.
 
 Mẫu Short công tắc:
-> "Tắt đèn rồi, sao thay bóng vẫn bị giật? Vì công tắc đấu nhầm vào dây trung tính. Đèn tắt thật, nhưng đuôi đèn vẫn còn điện. Đấu đúng: dây pha L vào công tắc, ra công tắc rồi mới lên đèn. Dây N đi thẳng tới đèn. Trước khi thay bóng, ngắt aptomat và thử bằng bút. Nhớ nhé: công tắc luôn cắt dây pha!"
+> "Tắt đèn rồi, sao thay bóng vẫn bị giật? Vì công tắc đấu nhầm vào dây trung tính. Đèn tắt thật, nhưng đuôi đèn vẫn còn điện. Đấu đúng: dây pha L vào công tắc, ra công tắc rồi mới lên đèn. Dây N đi thẳng tới đèn. Trước khi thay bóng, ngắt aptomat và thử bằng bút. Nhà bạn có ai thay bóng mà chỉ tắt công tắc không?"
 
 ## Video dài: 5–8 phút
 - 0–10 giây: nêu vấn đề và hậu quả. 10–20 giây: nói người xem sẽ làm được gì. Sau đó vào bài ngay.
@@ -68,6 +73,7 @@ Mẫu Short công tắc:
 
 ## Kiểm tra trước khi đăng (thiếu một mục thì chưa đăng)
 - [ ] 2 giây đầu có vấn đề cụ thể
+- [ ] Short kín khung dọc 9:16, xem trên điện thoại đọc được mọi chữ
 - [ ] Không có lời hứa mà video không thực hiện
 - [ ] Câu cuối trọn vẹn
 - [ ] Có ngắt điện và thử điện nếu có thao tác
@@ -79,11 +85,15 @@ Mẫu Short công tắc:
 | Ngày | Sub | Tổng video | Short nổi bật | Video dài nổi bật | Đã đổi gì trong skill | Kết quả thay đổi trước |
 |---|---|---|---|---|---|---|
 | 27/12/2026 | 0 | 2 | Q4UOzruEG44: 305 view, 3 like (khoảng 13 giờ) | lRmyP0591-4: 3 view, 1 like | Tạo phiên bản 1 | Chưa có |
+| 01/01/2027 | 0 | 2 (không có video mới) | Q4UOzruEG44: 316 view, 3 like | lRmyP0591-4: 19 view, 2 like | Short kín khung dọc và hình vật cắt đôi; câu cuối hỏi về nhà người xem; đổi hàng chờ | Chưa kiểm chứng được vì chưa có video làm theo phiên bản 1 |
 
 ## Đối thủ theo dõi
-| Kênh | Mốc 27/12/2026 | Bài học |
+| Kênh | Mốc 01/01/2027 | Bài học |
 |---|---|---|
-| Heavenly Dragon (@ThienLong-1995) | Short xdNIYZVWIt8 đấu công tắc, 40 giây: 618K view | Vào việc từ giây đầu, làm liền mạch, kết bằng câu hỏi mời bình luận |
-| Duy Khoa Home Electric (@duykhoabh) | 405 sub; video 0jArEp7NIA8 đèn LED sáng mờ: 104K view; phần lớn video dài khác dưới 100 view, Short thường 800–1.200 | Đề tài hiện tượng lạ. Video 104K là ngoại lệ, chỉ 125 like, có thể có quảng cáo, không coi là chuẩn |
-| Thông Não Khoa Học (UCooh6hWZ-opF5y_jyIELoag) | Video wmGvBeTE57s về CB chống giật: 45K view trong khoảng 3 tuần | Đặt câu hỏi nghịch lý, giải thích bằng ví dụ đời thường |
-| Luxs - Thợ điện Pro (UCzi7y4I1-1fkiLw3lBiVq0Q) | Short RwLWKrYhGYA, 15 giây: 4K view | Một Short một thao tác, rất ngắn |
+| Hiểu Điện Dễ Ợt (@hieudiendeot, UC3qy5Wg2vHm4EulO7hrTKwA) | CHUẨN SO SÁNH CHÍNH. 75 sub, 18 Short từ 25/12, tổng 82.635 view, giữa bảng khoảng 3.300 view mỗi Short. MacVN2XT_dM (đui đèn vẫn còn điện) 20.560; ca8zy4vtLPY (sét hỏng tivi) 45.324 | 35–43 giây, khoảng 2 Short mỗi ngày, tiêu đề là câu hỏi ngắn không hashtag, hình 3D cắt đôi, kết bằng câu hỏi |
+| Chuyện Thợ Giấu (@ChuyenThoGiau, UCayipZ4Fl4v0Mgj8IdXIAcA) | 267 sub, 67 video. o0ui_4CgtGA (ổ cắm ấm) 31.246; Pj4Gd0ZcHHs (máy giặt tê tay) 13.141 | Mở bằng cảm giác thật ở nhà, chui vào trong thiết bị, nêu dấu hiệu rồi khuyên gọi thợ |
+| Thông Não Khoa Học (UCooh6hWZ-opF5y_jyIELoag) | Video dài mới về điện: fPrKvhbZYTA khoảng 18.000 | Câu hỏi nghịch lý, ví dụ đời thường |
+| Luxs - Thợ điện Pro (UCzi7y4I1-1fkiLw3lBiVq0Q) | Short "Cách đấu X" 15–20 giây, thường 250–2.000 view | Dạng "cách đấu" yếu hơn dạng câu hỏi hiện tượng |
+| Duy Khoa Home Electric (@duykhoabh) | 0jArEp7NIA8 115.029 view, 130 like: ngoại lệ, có thể có quảng cáo. Video dài khác phần lớn dưới 250 | Đăng nhiều nhưng tiêu đề dài, kỹ thuật nặng thì ít người xem |
+
+Đã bỏ Heavenly Dragon: kênh chủ yếu về ô tô. Video tham khảo còn dùng được: xdNIYZVWIt8 (đấu công tắc, 621.646 view).
